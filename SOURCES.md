@@ -6,7 +6,7 @@ All numbers in this repository come from public sources. Each source asks to be 
 
 ```
 SOURCES AND CITATIONS - COT Pack (daily pack)
-Data retrieved 2026-11-20 UTC.
+Data retrieved 2026-11-27 UTC.
 
 U.S. Commodity Futures Trading Commission (CFTC), Commitments of Traders, Futures Only reports, from the CFTC Public
 Reporting Environment, https://publicreporting.cftc.gov :
@@ -27,7 +27,7 @@ This product is not endorsed by the CFTC.
 
 ```
 SOURCES AND CITATIONS - Gold Drivers (daily pack)
-Data retrieved 2026-11-20 UTC.
+Data retrieved 2026-11-27 UTC.
 
 Every number comes straight from the agency that publishes it. The series names (DFF, DFII10 and so on) are only the
 file names we use; they are the same names as in earlier packs.
@@ -46,7 +46,7 @@ file names we use; they are the same names as in earlier packs.
 
 [PCEPI] U.S. Bureau of Economic Analysis, National Income and Product Accounts: Personal Consumption Expenditures, chain-type price index, 2017=100, seasonally adjusted, monthly (NIPA series DPCERG, NipaDataM.txt), https://apps.bea.gov/national/Release/TXT/NipaDataM.txt
 
-[ICSA] U.S. Department of Labor, Employment and Training Administration, Unemployment Insurance Weekly Claims: national initial claims, seasonally adjusted, number of people, weekly ending Saturday (weekly claims data https://oui.doleta.gov/unemploy/claims.asp; newest weeks from the latest weekly news release https://www.dol.gov/ui/data.pdf)
+[ICSA] U.S. Department of Labor, Employment and Training Administration, Unemployment Insurance Weekly Claims: national initial claims, seasonally adjusted, number of people, weekly ending Saturday (weekly claims data https://oui.doleta.gov/unemploy/claims.asp; newest weeks from the weekly news releases https://www.dol.gov/ui/data.pdf)
 
 Derived series BREAKEVEN_10Y: calculated by Tower from two of the series above:
   10-year breakeven inflation = DGS10 minus DFII10 (same day, percentage points).
@@ -66,7 +66,7 @@ This product is not endorsed by the Federal Reserve, the BLS, the BEA, the Emplo
 
 ```
 SOURCES AND CITATIONS - Forex Daily (Federal Reserve rates), daily pack
-Data retrieved 2026-11-20 UTC.
+Data retrieved 2026-11-27 UTC.
 
 All numbers come straight from the Federal Reserve Board: the H.10 'Foreign Exchange Rates' release and the Board's broad
 dollar index, taken from the Board's Data Download Program (https://www.federalreserve.gov/datadownload/). The Board's data
