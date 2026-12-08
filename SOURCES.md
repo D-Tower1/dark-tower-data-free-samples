@@ -6,7 +6,7 @@ All numbers in this repository come from public sources. Each source asks to be 
 
 ```
 SOURCES AND CITATIONS - COT Pack (daily pack)
-Data retrieved 2026-11-27 UTC.
+Data retrieved 2026-12-07 UTC.
 
 U.S. Commodity Futures Trading Commission (CFTC), Commitments of Traders, Futures Only reports, from the CFTC Public
 Reporting Environment, https://publicreporting.cftc.gov :
@@ -27,7 +27,7 @@ This product is not endorsed by the CFTC.
 
 ```
 SOURCES AND CITATIONS - Gold Drivers (daily pack)
-Data retrieved 2026-11-27 UTC.
+Data retrieved 2026-12-07 UTC.
 
 Every number comes straight from the agency that publishes it. The series names (DFF, DFII10 and so on) are only the
 file names we use; they are the same names as in earlier packs.
@@ -66,7 +66,7 @@ This product is not endorsed by the Federal Reserve, the BLS, the BEA, the Emplo
 
 ```
 SOURCES AND CITATIONS - Forex Daily (Federal Reserve rates), daily pack
-Data retrieved 2026-11-27 UTC.
+Data retrieved 2026-12-07 UTC.
 
 All numbers come straight from the Federal Reserve Board: the H.10 'Foreign Exchange Rates' release and the Board's broad
 dollar index, taken from the Board's Data Download Program (https://www.federalreserve.gov/datadownload/). The Board's data
@@ -97,6 +97,12 @@ https://www.federalreserve.gov/releases/h10/ , series as named here.
 [DEXMAUS] Malaysian Ringgit to U.S. Dollar Spot Exchange Rate - Federal Reserve H.10 series RXI_N.B.MA
 [DEXSLUS] Sri Lankan Rupees to U.S. Dollar Spot Exchange Rate - Federal Reserve H.10 series RXI_N.B.SL
 [DTWEXBGS] Nominal Broad U.S. Dollar Index - Federal Reserve H.10 series JRXWTFB_N.B
+
+Taken from the Board's H.10 release page dated 2026-11-30 (https://www.federalreserve.gov/releases/h10/20261130/), because the
+Board's bulk download had no value: 2026-11-24 (22 series), 2026-11-25 (22 series), 2026-11-27 (22 series).
+
+Taken from the Board's H.10 release page dated 2026-12-07 (https://www.federalreserve.gov/releases/h10/20261207/), because the
+Board's bulk download had no value: 2026-11-30 (22 series), 2026-12-01 (22 series), 2026-12-02 (22 series), 2026-12-03 (22 series), 2026-12-04 (22 series).
 
 What the H.10 rates are: noon buying rates in New York City for cable transfers payable in foreign currencies, one
 value per business day. They are published by the Federal Reserve, normally once a week (Monday, for the week before).
