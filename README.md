@@ -27,36 +27,36 @@ Full 10-year history and daily updates, with a README, the source citations and 
 | `gold_drivers/` | What gold is watched next to: Fed funds rate, 10-year real yield, 10-year breakeven inflation (our calculation), broad dollar index (last 12 weeks); CPI, PCE prices and unemployment (last 3 months); jobless claims (last 12 weeks); CFTC gold positioning (last 12 weekly reports). No gold price. |
 | `fed_forex/` | The Federal Reserve's H.10 daily exchange rates of the US dollar against 22 currencies (last 12 weeks) and the latest rate and change per pair. One noon rate per business day; **not live prices**. |
 
-Built from our daily packs dated: COT 2026-12-11, Gold Drivers 2026-12-11, Forex Daily (Federal Reserve rates) 2026-12-11.
+Built from our daily packs dated: COT 2026-12-18, Gold Drivers 2026-12-18, Forex Daily (Federal Reserve rates) 2026-12-18.
 
 Files (rows, first and last date):
 ```
-  data/cot/COT_LATEST.csv  (65 rows, 2026-12-08 to 2026-12-08)
-  data/cot/british_pound.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/cot/copper.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/cot/crude_oil_wti.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/cot/dow.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/cot/euro_fx.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/cot/gold.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/cot/japanese_yen.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/cot/nasdaq.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/cot/natural_gas.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/cot/russell2000.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/cot/silver.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/cot/sp500.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/cot/treasury_10y.csv  (12 rows, 2026-09-22 to 2026-12-08)
-  data/fed_forex/FED_FX_DAILY.csv  (57 rows, 2026-09-14 to 2026-12-04)
+  data/cot/COT_LATEST.csv  (65 rows, 2026-12-16 to 2026-12-16)
+  data/cot/british_pound.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/cot/copper.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/cot/crude_oil_wti.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/cot/dow.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/cot/euro_fx.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/cot/gold.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/cot/japanese_yen.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/cot/nasdaq.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/cot/natural_gas.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/cot/russell2000.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/cot/silver.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/cot/sp500.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/cot/treasury_10y.csv  (12 rows, 2026-10-06 to 2026-12-16)
+  data/fed_forex/FED_FX_DAILY.csv  (57 rows, 2026-09-21 to 2026-12-11)
   data/fed_forex/FED_FX_LATEST.csv  (22 rows, latest per pair)
-  data/gold_drivers/BREAKEVEN_10Y.csv  (57 rows, 2026-09-17 to 2026-12-09)
+  data/gold_drivers/BREAKEVEN_10Y.csv  (57 rows, 2026-09-24 to 2026-12-16)
   data/gold_drivers/CPIAUCSL.csv  (3 rows, 2026-09-01 to 2026-11-01)
-  data/gold_drivers/DFF.csv  (84 rows, 2026-09-17 to 2026-12-09)
-  data/gold_drivers/DFII10.csv  (57 rows, 2026-09-17 to 2026-12-09)
-  data/gold_drivers/DTWEXBGS.csv  (57 rows, 2026-09-14 to 2026-12-04)
-  data/gold_drivers/ICSA.csv  (12 rows, 2026-09-19 to 2026-12-05)
+  data/gold_drivers/DFF.csv  (84 rows, 2026-09-24 to 2026-12-16)
+  data/gold_drivers/DFII10.csv  (57 rows, 2026-09-24 to 2026-12-16)
+  data/gold_drivers/DTWEXBGS.csv  (57 rows, 2026-09-21 to 2026-12-11)
+  data/gold_drivers/ICSA.csv  (12 rows, 2026-09-26 to 2026-12-12)
   data/gold_drivers/PCEPI.csv  (3 rows, 2026-08-01 to 2026-10-01)
   data/gold_drivers/UNRATE.csv  (3 rows, 2026-09-01 to 2026-11-01)
-  data/gold_drivers/cot_gold_history.csv  (12 rows, 2026-09-15 to 2026-12-01)
-  data/gold_drivers/cot_gold_latest.csv  (1 rows, 2026-12-01 to 2026-12-01)
+  data/gold_drivers/cot_gold_history.csv  (12 rows, 2026-09-29 to 2026-12-14)
+  data/gold_drivers/cot_gold_latest.csv  (1 rows, 2026-12-14 to 2026-12-14)
 ```
 
 ## Sources and licence
